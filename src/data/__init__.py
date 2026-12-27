@@ -1,0 +1,1 @@
+"""Planted-changepoint series generators."""

@@ -1,0 +1,54 @@
+{
+  "pelt_planted": [
+    300,
+    600,
+    900
+  ],
+  "pelt_estimated": [
+    300,
+    600,
+    900
+  ],
+  "pelt_matches_ruptures": true,
+  "race_delays": {
+    "MA": 23,
+    "CUSUM": 3,
+    "BOCPD": 3,
+    "PELT": 0
+  },
+  "target_fa": 0.002,
+  "cusum_delay_at_target": 1.732,
+  "ma_delay_at_target": 10.009,
+  "scores": [
+    {
+      "name": "MA",
+      "mean_delay": 23.125,
+      "false_alarm_rate": 0.00021,
+      "detected_fraction": 1.0
+    },
+    {
+      "name": "raw threshold",
+      "mean_delay": 0.825,
+      "false_alarm_rate": 0.00344,
+      "detected_fraction": 1.0
+    },
+    {
+      "name": "CUSUM",
+      "mean_delay": 2.4,
+      "false_alarm_rate": 0.00058,
+      "detected_fraction": 1.0
+    },
+    {
+      "name": "BOCPD",
+      "mean_delay": 0.925,
+      "false_alarm_rate": 0.00069,
+      "detected_fraction": 1.0
+    },
+    {
+      "name": "PELT",
+      "mean_delay": 0.1,
+      "false_alarm_rate": 0.0,
+      "detected_fraction": 1.0
+    }
+  ]
+}

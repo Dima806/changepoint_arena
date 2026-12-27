@@ -1,0 +1,44 @@
+# changepoint_arena configuration.
+# Break locations, shift sizes (mean / variance / trend), noise, and seeds.
+# Everything the planted series depends on lives here, never hard-coded in code.
+
+seed: 7
+n: 1200
+noise_sd: 1.0
+baseline_n: 80          # points used to estimate the pre-change mean and sd
+
+mean_shift:
+  location: 500
+  delta: 3.0            # level jump, in units of noise_sd
+
+variance_shift:
+  location: 500
+  factor: 3.5           # post-change sd = factor * noise_sd
+
+trend_change:
+  location: 500
+  slope: 0.05           # per-step slope after the break (flat before)
+
+multi:
+  locations: [300, 600, 900]
+  deltas: [3.0, -2.5, 4.0]
+
+spike:                   # notebook 01: a transient anomaly plus a persistent shift
+  spike_location: 250
+  spike_size: 9.0
+  shift_location: 600
+  shift_delta: 3.0
+
+detectors:
+  ma_window: 50
+  ma_k: 1.5             # smoothed-line threshold, in units of noise_sd
+  raw_k: 3.0            # raw-metric threshold, in units of noise_sd
+  cusum_k: 0.5          # CUSUM reference / slack, in sd units
+  cusum_h: 8.0          # CUSUM decision interval, in sd units (low delay and low FA)
+  bocpd_lambda: 250.0   # BOCPD expected run length (hazard = 1 / lambda)
+  bocpd_threshold: 0.30 # alarm when P(recent change) exceeds this
+  pelt_penalty: 0.0     # 0 => auto (BIC-like: 2 * sigma^2 * log n)
+
+arena:
+  n_seeds: 40           # series averaged over for the delay / false-alarm curves
+  tolerance: 40         # a true break counts as detected if an alarm lands within this

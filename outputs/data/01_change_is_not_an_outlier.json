@@ -1,0 +1,7 @@
+{
+  "spike_location": 250,
+  "shift_location": 550,
+  "outlier_alarms_total": 4,
+  "outlier_alarms_after_settled": 0,
+  "lesson": "An outlier detector flags the spike and the shift onset, then goes silent; it never reports that the level moved for good."
+}

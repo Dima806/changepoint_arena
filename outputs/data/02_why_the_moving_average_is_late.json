@@ -1,0 +1,16 @@
+{
+  "window": 50,
+  "ma_delay_at_window_50": 23,
+  "delay_by_window": {
+    "10": 4.5,
+    "20": 9.08,
+    "40": 17.75,
+    "60": 26.83,
+    "80": 35.67,
+    "100": 44.5,
+    "120": 53.83,
+    "150": 67.33
+  },
+  "raw_threshold_false_alarms_on_1200_quiet_points": 13,
+  "raw_threshold_delay_on_step": 0.0
+}

@@ -1,0 +1,9 @@
+{
+  "mean_shift_cusum_delay": 1.0,
+  "variance_shift_bocpd_delay": 2.0,
+  "variance_shift_mean_cusum_delay": 4.0,
+  "variance_shift_mean_cusum_alarm_count": 40,
+  "trend_change_cusum_delay": 12.0,
+  "trend_change_detected_by_bocpd": false,
+  "drift_detection_delay": 4
+}

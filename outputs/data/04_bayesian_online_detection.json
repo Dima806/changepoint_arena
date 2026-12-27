@@ -1,0 +1,12 @@
+{
+  "breaks": [
+    200,
+    400
+  ],
+  "first_alarm_after_each_break": {
+    "200": 200,
+    "400": 400
+  },
+  "single_shift_bocpd_first_alarm": 503,
+  "single_shift_cusum_first_alarm": 503
+}
